@@ -95,12 +95,14 @@ rif_decompose <- function(formula, data, group, ref_group = NULL,
 
   if (!is.data.frame(data)) stop("'data' must be a data frame.")
   if (!group %in% names(data)) stop("'group' column not found in 'data'.")
+  data[[group]] <- as.character(data[[group]])
   gvals <- sort(unique(data[[group]]))
   if (length(gvals) != 2L) {
     stop("'group' must have exactly two distinct values; found ",
          length(gvals), ".")
   }
   if (is.null(ref_group)) ref_group <- gvals[1]
+  ref_group <- as.character(ref_group)
   if (!ref_group %in% gvals) stop("'ref_group' is not one of the values of 'group'.")
   other_group <- gvals[gvals != ref_group]
 

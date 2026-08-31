@@ -2,6 +2,7 @@
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/aandoye/rifexpectile/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/aandoye/rifexpectile/actions/workflows/R-CMD-check.yaml)
+[![CRAN status](https://www.r-pkg.org/badges/version/rifexpectile)](https://CRAN.R-project.org/package=rifexpectile)
 <!-- badges: end -->
 
 Density-free RIF (recentered influence function) regressions for
@@ -15,7 +16,11 @@ bandwidth choice, and no kernel smoothing.
 ## Installation
 
 ```r
-# Development version from GitHub
+install.packages("rifexpectile")
+```
+
+Development version from GitHub:
+```r
 # install.packages("remotes")
 remotes::install_github("aandoye/rifexpectile", build_vignettes = TRUE)
 ```

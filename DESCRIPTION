@@ -1,6 +1,6 @@
 Package: rifexpectile
 Title: Density-Free RIF Decompositions for Unconditional Expectiles
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: 
     person("Abdoul Aziz", "Ndoye", email = "abdoulaziz1.ndoye@gmail.com",
            role = c("aut", "cre"))
@@ -31,8 +31,8 @@ BugReports: https://github.com/aandoye/rifexpectile/issues
 Config/roxygen2/version: 8.1.0
 LazyData: true
 NeedsCompilation: no
-Packaged: 2026-08-21 13:06:16 UTC; aziz
+Packaged: 2026-08-31 19:51:12 UTC; aziz
 Author: Abdoul Aziz Ndoye [aut, cre]
 Maintainer: Abdoul Aziz Ndoye <abdoulaziz1.ndoye@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-08-30 09:10:02 UTC
+Date/Publication: 2026-08-31 22:00:21 UTC
